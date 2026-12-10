@@ -102,6 +102,15 @@
       .hero h1 em{font-style:normal; color:var(--teal); border-bottom:4px solid var(--amber)}
       .hero .who{font-weight:700; color:var(--teal); font-size:15px; margin:0 0 10px}
       .hero p.lead{font-size:17.5px; color:var(--ink-2); margin:0 0 26px; max-width:34em}
+      .hero .lead-intro{font-weight:700; font-size:17.5px; color:var(--ink); margin:0 0 10px}
+      .hero .lead-list{list-style:none; margin:0 0 28px; padding:0; display:grid; gap:9px; max-width:36em}
+      .hero .lead-list li{position:relative; padding-left:22px; font-size:16.5px; line-height:1.5; color:var(--ink-2)}
+      .hero .lead-list li::before{content:""; position:absolute; left:2px; top:.52em; width:8px; height:8px; border-radius:50%}
+      .hero .lead-list li:nth-child(1)::before{background:var(--teal)}
+      .hero .lead-list li:nth-child(2)::before{background:var(--study, #e8761a)}
+      .hero .lead-list li:nth-child(3)::before{background:var(--soc, #5f7d1e)}
+      .hero .lead-list li:nth-child(4)::before{background:var(--doi, #c22f1d)}
+      .hero .lead-list li strong{color:var(--ink)}
       .hero-ctas{display:flex; gap:12px; flex-wrap:wrap}
       .btn{
         display:inline-flex; align-items:center; gap:8px;
@@ -1192,7 +1201,13 @@
             <div>
               <p class="who">Team Giáo viên Plus — đội ngũ xây dựng công cụ số cho giáo viên và học sinh</p>
               <h1>Làm công cụ giúp giáo viên <em>bớt việc giấy tờ</em> và học sinh học tốt hơn.</h1>
-              <p class="lead">Bốn ứng dụng trong một nhà: <strong>Giáo viên Plus</strong> gom trọn việc ra đề và kiểm tra — làm ma trận theo yêu cầu cần đạt, trích đề từ ngân hàng câu hỏi, thi trực tuyến hoặc chấm phiếu giấy bằng ảnh chụp. <strong>StudyAI</strong> là gia sư AI đồng hành cùng học sinh lớp 1–9: hỏi đáp 24/7, giải bài tập từng bước và luyện trắc nghiệm theo SGK mới. <strong>Học cùng sóc AI</strong> là gia sư AI mới cùng linh vật Bạn Sóc, dạy theo nấc: học sinh thử làm trước mới xem được lời giải, chỉ học đúng lớp 1–9 và môn đã chọn. <strong>Quản lý Công tác Đội THCS</strong> lo phần thi đua của trường THCS: chấm nề nếp theo thang 100 điểm, xếp hạng Chi đội theo tuần và trao cờ thi đua.</p>
+              <p class="lead-intro">Bốn ứng dụng trong một nhà:</p>
+              <ul class="lead-list">
+                <li><strong>Giáo viên Plus:</strong> ra đề theo ma trận, thi trực tuyến, chấm phiếu giấy bằng ảnh chụp.</li>
+                <li><strong>StudyAI:</strong> gia sư AI lớp 1–9, hỏi đáp 24/7, giải bài từng bước, trắc nghiệm SGK mới.</li>
+                <li><strong>Học cùng sóc AI:</strong> học theo nấc, thử làm trước mới xem lời giải, đúng lớp và môn đã chọn.</li>
+                <li><strong>Quản lý Công tác Đội THCS:</strong> chấm nề nếp thang 100, xếp hạng Chi đội theo tuần.</li>
+              </ul>
               <div class="hero-ctas">
                 <a class="btn btn-primary" href="https://giao-vien-plus.vercel.app" target="_blank" rel="noopener">Dùng Giáo viên Plus ngay</a>
                 <a class="btn btn-ghost" href="https://study-nine-silk.vercel.app/" target="_blank" rel="noopener">Dùng StudyAI ngay</a>
